@@ -1,1 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Winnie Mwaura | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        /* General Styling */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f6f8;
+            color: #333;
+        }
+
+        h1, h2, h3 {
+            margin: 0.5em 0;
+        }
+
+        a {
+            text-decoration: none;
+            color: #0077cc;
+        }
+
+        /* Header */
+        header {
+            background-color: #1e293b;
+            color: white;
+            text-align: center;
+            padding: 2em;
+        }
+
+        header a {
+            color: #38bdf8;
+            font-weight: bold;
+        }
+
+        /* Main Content */
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 1em;
+        }
+
+        /* Sections */
+        section {
+            margin-top: 2em;
+            background-color: white;
+            padding: 2em;
+            border-radius: 10px;
+        }
+
+        /* Skills List */
+        ul {
+            list-style-type: square;
+            padding-left: 1.5em;
+        }
+
+        /* Projects Grid */
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5em;
+        }
+
+        /* Project Card */
+        article {
+            padding: 1.5em;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+            background-color: #fff;
+        }
+
+        article:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 1.5em;
+            margin-top: 2em;
+            background-color: #1e293b;
+            color: white;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            header {
+                padding: 1.5em;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Winnie Mwaura</h1>
+        <p>
+            <a href="https://github.com/WinnieMwaura" target="_blank">
+                Visit My GitHub
+            </a>
+        </p>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Me</h2>
+            <p>
+                I am Winnie Mwaura, a Software Engineer passionate about building
+                efficient, user-friendly applications. I enjoy problem-solving and
+                continuously improving my skills through hands-on development.
+            </p>
+
+            <h3>Skills</h3>
+            <ul>
+                <li>C</li>
+                <li>C++</li>
+                <li>JavaScript</li>
+                <li>Structured Query Language (SQL)</li>
+                <li>Visual Basic</li>
+                <li>HTML & CSS</li>
+            </ul>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <h2>Projects</h2>
+
+            <div class="project-grid">
+
+                <article>
+                    <h3>Moringa Frontpage</h3>
+                    <p>
+                        A responsive front page built using HTML and CSS,
+                        demonstrating layout design and styling techniques.
+                    </p>
+                    <a href="https://github.com/WinnieMwaura/Moringa-Frontpage" target="_blank">
+                        View Project
+                    </a>
+                </article>
+
+                <article>
+                    <h3>Cat Adoption Website</h3>
+                    <p>
+                        A responsive website using Flexbox to display cat breeds,
+                        focusing on layout and user experience.
+                    </p>
+                    <a href="#">View Project</a>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Winnie Mwaura</p>
+    </footer>
+
+</body>
+</html>
 
